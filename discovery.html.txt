@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BiteBalance | Campus Food Discovery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div>
+      <h1>BiteBalance</h1>
+      <p>Spend Smart. Eat Better. &mdash; Campus Budget &amp; Food Discovery</p>
+    </div>
+    <nav>
+      <a href="index.html">Dashboard</a>
+      <a href="expenses.html">Expense History</a>
+      <a href="discovery.html" class="active">Campus Food Discovery</a>
+    </nav>
+  </header>
+
+  <main class="container">
+
+    <!-- Budget-Aware Recommendation Highlight -->
+    <section class="card">
+      <h2>Budget-Aware Meal Recommendations (Under &#8377;100)</h2>
+      <p style="font-size: 0.88rem; color: #555; margin-bottom: 14px;">
+        Filtered using your remaining monthly balance (<strong>&#8377;880</strong>), student price logs, and community ratings.
+      </p>
+
+      <div class="food-grid">
+        <div class="food-card">
+          <h3>Masala Dosa + Filter Coffee</h3>
+          <div class="food-meta">South Block Cafe &bull; <span class="price-tag">&#8377;75</span> &bull; &#9733; 4.6/5</div>
+          <p style="font-size: 0.88rem;">"Crispy dosa with fresh chutney and strong coffee. Best value breakfast before 9 AM lectures."</p>
+        </div>
+
+        <div class="food-card">
+          <h3>Paneer Kathi Roll</h3>
+          <div class="food-meta">Campus North Canteen &bull; <span class="price-tag">&#8377;85</span> &bull; &#9733; 4.5/5</div>
+          <p style="font-size: 0.88rem;">"Filling portion with generous paneer stuffing. Great lunch option under &#8377;100."</p>
+        </div>
+
+        <div class="food-card">
+          <h3>Rajma Chawal Bowl</h3>
+          <div class="food-meta">Hostel Night Mess &bull; <span class="price-tag">&#8377;65</span> &bull; &#9733; 4.4/5</div>
+          <p style="font-size: 0.88rem;">"Homestyle taste and budget-friendly when saving for the end of the month."</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- All Community-Shared Campus Reviews -->
+    <section class="card">
+      <h2>Recent Campus Food Reviews</h2>
+      <div class="food-grid">
+        <div class="food-card">
+          <h3>Veg Hakka Noodles</h3>
+          <div class="food-meta">Gate 2 Food Plaza &bull; <span class="price-tag">&#8377;110</span> &bull; &#9733; 4.2/5</div>
+          <p style="font-size: 0.88rem;">"Good quantity to share between two people after evening classes."</p>
+        </div>
+
+        <div class="food-card">
+          <h3>Egg Fried Rice</h3>
+          <div class="food-meta">Main Canteen Express &bull; <span class="price-tag">&#8377;95</span> &bull; &#9733; 4.3/5</div>
+          <p style="font-size: 0.88rem;">"Quick 5-minute service and consistently fresh."</p>
+        </div>
+
+        <div class="food-card">
+          <h3>Cold Coffee &amp; Veg Sandwich</h3>
+          <div class="food-meta">Library Brew Corner &bull; <span class="price-tag">&#8377;120</span> &bull; &#9733; 4.7/5</div>
+          <p style="font-size: 0.88rem;">"Slightly pricier snack combo, ideal for long study sessions."</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    BiteBalance Project &mdash; Dhanya, Krushn Patel, Kush Patel, and Lingeshwaran
+  </footer>
+
+</body>
+</html>

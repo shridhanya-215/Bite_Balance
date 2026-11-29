@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BiteBalance | Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div>
+      <h1>BiteBalance</h1>
+      <p>Spend Smart. Eat Better. &mdash; Campus Budget &amp; Food Discovery</p>
+    </div>
+    <nav>
+      <a href="index.html" class="active">Dashboard</a>
+      <a href="expenses.html">Expense History</a>
+      <a href="discovery.html">Campus Food Discovery</a>
+    </nav>
+  </header>
+
+  <main class="container">
+
+    <!-- Monthly Budget Status Banner -->
+    <div class="alert-warning">
+      <strong>Budget Alert:</strong> You have used <strong>78%</strong> of your monthly budget. Keep meal choices under &#8377;120 to stay on track.
+    </div>
+
+    <!-- Budget Overview Boxes -->
+    <section class="summary-grid">
+      <div class="stat-box">
+        <h3>Monthly Budget</h3>
+        <div class="amount">&#8377;4,000</div>
+      </div>
+      <div class="stat-box">
+        <h3>Total Spent</h3>
+        <div class="amount">&#8377;3,120</div>
+      </div>
+      <div class="stat-box">
+        <h3>Remaining Balance</h3>
+        <div class="amount">&#8377;880</div>
+      </div>
+      <div class="stat-box">
+        <h3>Top Spending Category</h3>
+        <div class="amount">Food (62%)</div>
+      </div>
+    </section>
+
+    <!-- Log New Expense Form -->
+    <section class="card">
+      <h2>Log a New Daily Expense</h2>
+      <p style="font-size: 0.88rem; color: #555; margin-bottom: 14px;">
+        Personal spending records remain private to your account. Food item details, prices, and reviews are shared with the campus community only when you explicitly choose to submit them.
+      </p>
+
+      <form action="expenses.html">
+        <div class="form-group">
+          <label for="category">Category</label>
+          <select id="category" name="category">
+            <option value="Food">Food</option>
+            <option value="Travel">Travel</option>
+            <option value="Academics">Academics</option>
+            <option value="Entertainment">Entertainment</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="amount">Amount Spent (&#8377;)</label>
+          <input type="number" id="amount" name="amount" placeholder="e.g., 90" required>
+        </div>
+
+        <div class="form-group">
+          <label for="date">Date</label>
+          <input type="date" id="date" name="date" required>
+        </div>
+
+        <div class="form-group">
+          <label for="outlet">Restaurant / Canteen Name (For Food Purchases)</label>
+          <input type="text" id="outlet" name="outlet" placeholder="e.g., South Block Cafe">
+        </div>
+
+        <div class="form-group">
+          <label for="item">Food Item or Description</label>
+          <input type="text" id="item" name="item" placeholder="e.g., Masala Dosa" required>
+        </div>
+
+        <div class="form-group">
+          <label for="review">Optional Food Rating &amp; Review</label>
+          <textarea id="review" name="review" rows="2" placeholder="Share how the food, price, and portion size were..."></textarea>
+        </div>
+
+        <div class="checkbox-row">
+          <input type="checkbox" id="shareCommunity" name="shareCommunity">
+          <label for="shareCommunity" style="font-weight: normal; margin: 0;">
+            Submit this food item, price, and review to the campus community discovery feed
+          </label>
+        </div>
+
+        <br>
+        <button type="submit">Save Expense</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    BiteBalance Project &mdash; Dhanya, Krushn Patel, Kush Patel, and Lingeshwaran
+  </footer>
+
+</body>
+</html>
