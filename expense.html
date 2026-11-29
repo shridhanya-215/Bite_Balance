@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BiteBalance | Expense History</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div>
+      <h1>BiteBalance</h1>
+      <p>Spend Smart. Eat Better. — Personal Expense Log</p>
+    </div>
+    <nav>
+      <a href="index.html">Dashboard</a>
+      <a href="expenses.html" class="active">Expense History</a>
+      <a href="discovery.html">Campus Food Discovery</a>
+    </nav>
+  </header>
+
+  <main class="container">
+
+    <!-- Category Breakdown Card -->
+    <section class="card">
+      <h2>Monthly Spending Breakdown (₹3,120 / ₹4,000)</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Category</th>
+            <th>Total Spent</th>
+            <th>Share of Spending</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Food</strong></td>
+            <td>₹1,940</td>
+            <td>62%</td>
+          </tr>
+          <tr>
+            <td><strong>Travel</strong></td>
+            <td>₹520</td>
+            <td>17%</td>
+          </tr>
+          <tr>
+            <td><strong>Academics</strong></td>
+            <td>₹410</td>
+            <td>13%</td>
+          </tr>
+          <tr>
+            <td><strong>Entertainment &amp; Other</strong></td>
+            <td>₹250</td>
+            <td>8%</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Chronological Transaction Table -->
+    <section class="card">
+      <h2>Recent Private Transactions</h2>
+      <p style="font-size: 0.88rem; color: #555; margin-bottom: 10px;">
+        Only visible to your account. Shared items are marked with a community badge.
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Category</th>
+            <th>Details / Outlet</th>
+            <th>Amount</th>
+            <th>Visibility</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>28 Nov 2026</td>
+            <td>Food</td>
+            <td>Paneer Roll — Campus Central Canteen</td>
+            <td>₹85</td>
+            <td><span class="badge">Shared Review</span></td>
+          </tr>
+          <tr>
+            <td>27 Nov 2026</td>
+            <td>Academics</td>
+            <td>Lab Record Binding &amp; Printouts</td>
+            <td>₹140</td>
+            <td>Private</td>
+          </tr>
+          <tr>
+            <td>26 Nov 2026</td>
+            <td>Food</td>
+            <td>Masala Dosa — South Block Cafe</td>
+            <td>₹70</td>
+            <td><span class="badge">Shared Review</span></td>
+          </tr>
+          <tr>
+            <td>25 Nov 2026</td>
+            <td>Travel</td>
+            <td>Metro &amp; Auto Share to Hostel</td>
+            <td>₹95</td>
+            <td>Private</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Demonstration of Over-Budget Handling (Section 5.2 of Proposal) -->
+    <div class="alert-danger">
+      <strong>Over-Budget Handling Preview:</strong> If a new purchase exceeds your ₹880 remaining balance, BiteBalance still saves the legitimate transaction, updates your balance accurately (e.g., <em>-₹120 Over Budget</em>), and flags the dashboard without blocking your entry.
+    </div>
+
+  </main>
+
+  <footer>
+    BiteBalance Project Prototype — Team: Dhanya, Krushn Patel, Kush Patel &amp; Lingeshwaran
+  </footer>
+
+</body>
+</html>
